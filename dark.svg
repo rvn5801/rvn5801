@@ -1,0 +1,238 @@
+<svg width="1180" height="610" viewBox="0 0 1180 610" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+  <clipPath id="cardClip"><rect width="1180" height="610" rx="24"/></clipPath>
+  <clipPath id="leftClip"><rect x="24" y="24" width="440" height="562" rx="18"/></clipPath>
+  <clipPath id="rightClip"><rect x="484" y="24" width="672" height="562" rx="18"/></clipPath>
+
+  <radialGradient id="glowBlue" cx="18%" cy="12%" r="55%">
+    <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowPurple" cx="88%" cy="18%" r="55%">
+    <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.24"/>
+    <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowEmerald" cx="55%" cy="95%" r="60%">
+    <stop offset="0%" stop-color="#10B981" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+  </radialGradient>
+
+  <filter id="noise" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.025 0"/>
+  </filter>
+
+  <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+
+  <linearGradient id="asciiGrad" x1="-20%" y1="0%" x2="80%" y2="0%">
+    <stop offset="0%" stop-color="#22D3EE"/>
+    <stop offset="50%" stop-color="#7C3AED"/>
+    <stop offset="100%" stop-color="#10B981"/>
+    <animate attributeName="x1" values="-20%;120%;-20%" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="80%;220%;80%" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+
+  <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#7C3AED"/>
+    <stop offset="50%" stop-color="#22D3EE"/>
+    <stop offset="100%" stop-color="#10B981"/>
+  </linearGradient>
+
+  <linearGradient id="typeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#22D3EE"/>
+    <stop offset="100%" stop-color="#10B981"/>
+  </linearGradient>
+
+  <linearGradient id="borderShimmer" gradientUnits="userSpaceOnUse" x1="-200" y1="0" x2="200" y2="800">
+    <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0"/>
+    <stop offset="46%" stop-color="#F8FAFC" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.5"/>
+    <stop offset="54%" stop-color="#F8FAFC" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1400 -400; 1400 400; -1400 -400" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+
+  <clipPath id="clipP1"><rect x="530" y="160" width="0" height="24">
+    <animate attributeName="width" calcMode="discrete" dur="20s" repeatCount="indefinite"
+      keyTimes="0;0.01;0.02;0.03;0.04;0.05;0.06;1"
+      values="0;21;42;63;84;105;130;130"/>
+  </rect></clipPath>
+  <clipPath id="clipP2"><rect x="530" y="160" width="0" height="24">
+    <animate attributeName="width" calcMode="discrete" dur="20s" repeatCount="indefinite"
+      keyTimes="0;0.25;0.262;0.274;0.286;0.298;0.31;1"
+      values="0;0;42;84;126;168;224;224"/>
+  </rect></clipPath>
+  <clipPath id="clipP3"><rect x="530" y="160" width="0" height="24">
+    <animate attributeName="width" calcMode="discrete" dur="20s" repeatCount="indefinite"
+      keyTimes="0;0.5;0.51;0.52;0.53;0.54;0.55;0.56;1"
+      values="0;0;31;63;95;126;158;182;182"/>
+  </rect></clipPath>
+  <clipPath id="clipP4"><rect x="530" y="160" width="0" height="24">
+    <animate attributeName="width" calcMode="discrete" dur="20s" repeatCount="indefinite"
+      keyTimes="0;0.75;0.762;0.774;0.786;0.798;0.81;1"
+      values="0;0;42;84;126;168;214;214"/>
+  </rect></clipPath>
+</defs>
+
+<g clip-path="url(#cardClip)">
+  <rect width="1180" height="610" fill="#030712"/>
+
+  <g><rect width="1180" height="610" fill="url(#glowBlue)">
+    <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;20 12;0 0" dur="11s" repeatCount="indefinite"/>
+  </rect></g>
+  <g><rect width="1180" height="610" fill="url(#glowPurple)">
+    <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;-16 14;0 0" dur="13s" repeatCount="indefinite"/>
+  </rect></g>
+  <g><rect width="1180" height="610" fill="url(#glowEmerald)">
+    <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;12 -18;0 0" dur="16s" repeatCount="indefinite"/>
+  </rect></g>
+
+  <rect width="1180" height="610" filter="url(#noise)"/>
+
+  <!-- floating particles -->
+  <circle cx="120" cy="80" r="1.6" fill="#22D3EE"><animate attributeName="cy" values="80;40;80" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.8;0" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="360" cy="500" r="1.3" fill="#7C3AED"><animate attributeName="cy" values="500;460;500" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="9s" repeatCount="indefinite"/></circle>
+  <circle cx="640" cy="60" r="1.8" fill="#10B981"><animate attributeName="cy" values="60;100;60" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="780" cy="540" r="1.4" fill="#22D3EE"><animate attributeName="cy" values="540;500;540" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.8;0" dur="6s" repeatCount="indefinite"/></circle>
+  <circle cx="980" cy="90" r="1.5" fill="#7C3AED"><animate attributeName="cy" values="90;130;90" dur="10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="10s" repeatCount="indefinite"/></circle>
+  <circle cx="1100" cy="310" r="1.3" fill="#10B981"><animate attributeName="cy" values="310;270;310" dur="7.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="7.5s" repeatCount="indefinite"/></circle>
+  <circle cx="210" cy="560" r="1.5" fill="#22D3EE"><animate attributeName="cy" values="560;520;560" dur="9.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.8;0" dur="9.5s" repeatCount="indefinite"/></circle>
+  <circle cx="900" cy="480" r="1.4" fill="#7C3AED"><animate attributeName="cy" values="480;440;480" dur="8.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.5s" repeatCount="indefinite"/></circle>
+
+  <rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="url(#borderShimmer)" stroke-width="1.6"/>
+  <rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- ============================================================ LEFT PANEL ============================================================ -->
+  <g clip-path="url(#leftClip)">
+    <rect x="24" y="24" width="440" height="562" fill="#0F172A" fill-opacity="0.55"/>
+    <rect x="24" y="24" width="440" height="150" fill="#F8FAFC" opacity="0.03"/>
+    <rect x="24" width="440" height="24" fill="#22D3EE" opacity="0.06">
+      <animate attributeName="y" values="24;562;24" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <g transform="translate(244,235)">
+      <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -6;0 0" dur="6s" repeatCount="indefinite"/>
+      <g font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="11" text-anchor="middle" fill="url(#asciiGrad)">
+        <text xml:space="preserve" x="0" y="-124" opacity="0">.:=+*#%%#*+=:.<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.0125;0.9167;0.9583;1" values="0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-111" opacity="0">:+%@@@@@@@@@@@@%+:<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.00625;0.01875;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-98" opacity="0">-#@@@@@@@@@@@@@@@@@@#-<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.0125;0.025;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-85" opacity="0">+@@@@@@@@@@@@@@@@@@@@@@+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.01875;0.03125;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-72" opacity="0">#@@@@@@@%#*++++*#%@@@@@@#<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.025;0.0375;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-59" opacity="0">*@@@@@%+:        :+%@@@@@*<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.03125;0.04375;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-46" opacity="0">:@@@@#:   .:=++++=:.   :#@@@@:<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.0375;0.05;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-33" opacity="0">@@@@+   .+%@@@@@@@@@@%+.   +@@@@<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.04375;0.05625;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-20" opacity="0">@@@#   +@@@@@@@@@@@@@@@@+   #@@@<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.05;0.0625;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="-7"  opacity="0">@@@#   @@@@%=:    :=%@@@@   #@@@<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.05625;0.06875;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="6"   opacity="0">@@@#   @@@#         #@@@   #@@@<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.0625;0.075;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="19"  opacity="0">@@@#   %@@%+.     .+%@@%   #@@@<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.06875;0.08125;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="32"  opacity="0">@@@@+   +%@@@@%%%%@@@@%+   +@@@@<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.075;0.0875;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="45"  opacity="0">:@@@@#:   :=+**+=:   :#@@@@:<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.08125;0.09375;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="58"  opacity="0">*@@@@@%+:        :+%@@@@@*<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.0875;0.1;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="71"  opacity="0">#@@@@@@@%#*++++*#%@@@@@@#<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.09375;0.10625;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="84"  opacity="0">+@@@@@@@@@@@@@@@@@@@@@@+<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.1;0.1125;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="97"  opacity="0">-#@@@@@@@@@@@@@@@@@@#-<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.10625;0.11875;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="110" opacity="0">:+%@@@@@@@@@@@@%+:<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.1125;0.125;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+        <text xml:space="preserve" x="0" y="123" opacity="0">.:=+*#%%#*+=:.<animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.11875;0.13125;0.9167;0.9583;1" values="0;0;1;1;0;0"/></text>
+      </g>
+    </g>
+
+    <text x="244" y="385" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#94A3B8">&gt; compiling_identity</text>
+    <rect x="358" y="373" width="7" height="14" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="244" y="416" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569" opacity="0">
+      cyber_avatar.ascii
+      <animate attributeName="opacity" dur="24s" repeatCount="indefinite" keyTimes="0;0.15;0.9167;0.9583;1" values="0;0.7;0.7;0;0"/>
+    </text>
+
+    <rect x="24" y="24" width="440" height="562" rx="18" fill="none" stroke="rgba(255,255,255,0.08)"/>
+  </g>
+
+  <!-- ============================================================ RIGHT PANEL ============================================================ -->
+  <g clip-path="url(#rightClip)">
+    <rect x="484" y="24" width="672" height="562" fill="#0F172A" fill-opacity="0.55"/>
+    <rect x="484" y="24" width="672" height="150" fill="#F8FAFC" opacity="0.03"/>
+
+    <rect x="484" y="24" width="672" height="34" fill="#0B1220" fill-opacity="0.75"/>
+    <line x1="484" y1="58" x2="1156" y2="58" stroke="rgba(255,255,255,0.08)"/>
+    <circle cx="508" cy="41" r="6" fill="#FF5F56"/>
+    <circle cx="528" cy="41" r="6" fill="#FFBD2E"/>
+    <circle cx="548" cy="41" r="6" fill="#27C93F"/>
+    <text x="820" y="46" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#94A3B8">venkata@github:~</text>
+
+    <text x="508" y="100" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#F8FAFC" opacity="0">
+      Hi 👋
+      <animate attributeName="opacity" dur="0.6s" begin="0.3s" fill="freeze" values="0;1"/>
+    </text>
+    <text x="508" y="140" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="url(#accentGrad)" opacity="0">
+      I&#8217;m Venkata Narayana Redrouthu
+      <animate attributeName="opacity" dur="0.7s" begin="0.9s" fill="freeze" values="0;1"/>
+    </text>
+
+    <text x="508" y="177" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#475569" opacity="0">
+      &gt;
+      <animate attributeName="opacity" dur="0.4s" begin="1.5s" fill="freeze" values="0;1"/>
+    </text>
+
+    <g opacity="0"><animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.06;0.235;0.25;1" values="0;1;1;0;0"/>
+      <g clip-path="url(#clipP1)"><text x="530" y="177" xml:space="preserve" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="url(#typeGrad)">AI Engineer</text>
+        <rect x="662" y="161" width="3" height="20" fill="#22D3EE"><animate attributeName="opacity" values="1;0" dur="0.9s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.25;0.31;0.485;0.5;1" values="0;0;1;1;0;0"/>
+      <g clip-path="url(#clipP2)"><text x="530" y="177" xml:space="preserve" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="url(#typeGrad)">Full-Stack Developer</text>
+        <rect x="756" y="161" width="3" height="20" fill="#22D3EE"><animate attributeName="opacity" values="1;0" dur="0.9s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.5;0.56;0.735;0.75;1" values="0;0;1;1;0;0"/>
+      <g clip-path="url(#clipP3)"><text x="530" y="177" xml:space="preserve" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="url(#typeGrad)">GenAI Enthusiast</text>
+        <rect x="714" y="161" width="3" height="20" fill="#22D3EE"><animate attributeName="opacity" values="1;0" dur="0.9s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="20s" repeatCount="indefinite" keyTimes="0;0.75;0.81;0.985;1" values="0;0;1;1;0"/>
+      <g clip-path="url(#clipP4)"><text x="530" y="177" xml:space="preserve" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="url(#typeGrad)">Open Source Builder</text>
+        <rect x="746" y="161" width="3" height="20" fill="#22D3EE"><animate attributeName="opacity" values="1;0" dur="0.9s" repeatCount="indefinite"/></rect></g>
+    </g>
+
+    <line x1="508" y1="200" x2="1132" y2="200" stroke="rgba(255,255,255,0.08)"/>
+
+    <g font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#F8FAFC">
+      <text x="508" y="226" opacity="0">📍&#160;United States<animate attributeName="opacity" dur="0.5s" begin="1.9s" fill="freeze" values="0;1"/></text>
+      <text x="508" y="256" opacity="0">🎓&#160;MS Data Science, Stony Brook University<animate attributeName="opacity" dur="0.5s" begin="2.3s" fill="freeze" values="0;1"/></text>
+      <text x="508" y="286" opacity="0">🎯&#160;AI Engineering, GenAI &amp; Computational Biology<animate attributeName="opacity" dur="0.5s" begin="2.7s" fill="freeze" values="0;1"/></text>
+      <text x="508" y="316" opacity="0">🔗&#160;rvn5801.github.io<animate attributeName="opacity" dur="0.5s" begin="3.1s" fill="freeze" values="0;1"/></text>
+      <text x="508" y="346" opacity="0">✉&#160;rvn5801@gmail.com<animate attributeName="opacity" dur="0.5s" begin="3.5s" fill="freeze" values="0;1"/></text>
+    </g>
+
+    <line x1="508" y1="368" x2="1132" y2="368" stroke="rgba(255,255,255,0.08)"/>
+    <text x="508" y="388" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2" fill="#475569">SKILLS</text>
+
+    <g font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#F8FAFC">
+      <!-- row 1 -->
+      <g><rect x="508" y="402" width="75" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="0s" repeatCount="indefinite"/></rect><text x="545" y="421" text-anchor="middle">Python</text></g>
+      <g><rect x="595" y="402" width="82" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="0.4s" repeatCount="indefinite"/></rect><text x="636" y="421" text-anchor="middle">FastAPI</text></g>
+      <g><rect x="689" y="402" width="82" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="0.8s" repeatCount="indefinite"/></rect><text x="730" y="421" text-anchor="middle">PyTorch</text></g>
+      <g><rect x="783" y="402" width="75" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="1.2s" repeatCount="indefinite"/></rect><text x="820" y="421" text-anchor="middle">GPT-4o</text></g>
+      <g><rect x="870" y="402" width="97" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="1.6s" repeatCount="indefinite"/></rect><text x="918" y="421" text-anchor="middle">LangChain</text></g>
+      <!-- row 2 -->
+      <g><rect x="508" y="444" width="68" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="2.0s" repeatCount="indefinite"/></rect><text x="542" y="463" text-anchor="middle">React</text></g>
+      <g><rect x="588" y="444" width="75" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="2.4s" repeatCount="indefinite"/></rect><text x="625" y="463" text-anchor="middle">Docker</text></g>
+      <g><rect x="675" y="444" width="104" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="2.8s" repeatCount="indefinite"/></rect><text x="727" y="463" text-anchor="middle">PostgreSQL</text></g>
+      <g><rect x="791" y="444" width="54" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="3.2s" repeatCount="indefinite"/></rect><text x="818" y="463" text-anchor="middle">AWS</text></g>
+      <g><rect x="857" y="444" width="54" height="30" rx="15" fill="#0F172A" stroke="rgba(255,255,255,0.1)" filter="url(#softGlow)" opacity="0.9"><animate attributeName="opacity" values="0.55;0.95;0.55" dur="3.4s" begin="3.6s" repeatCount="indefinite"/></rect><text x="884" y="463" text-anchor="middle">Git</text></g>
+    </g>
+
+    <line x1="508" y1="496" x2="1132" y2="496" stroke="rgba(255,255,255,0.08)"/>
+
+    <g font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#F8FAFC" text-anchor="middle">
+      <g><circle cx="715" cy="536" r="18" fill="#0F172A" stroke="rgba(255,255,255,0.12)" filter="url(#softGlow)"><animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/></circle><text x="715" y="540">GH</text></g>
+      <g><circle cx="785" cy="536" r="18" fill="#0F172A" stroke="rgba(255,255,255,0.12)" filter="url(#softGlow)"><animate attributeName="opacity" values="0.7;1;0.7" dur="4s" begin="0.6s" repeatCount="indefinite"/></circle><text x="785" y="540">in</text></g>
+      <g><circle cx="855" cy="536" r="18" fill="#0F172A" stroke="rgba(255,255,255,0.12)" filter="url(#softGlow)"><animate attributeName="opacity" values="0.7;1;0.7" dur="4s" begin="1.2s" repeatCount="indefinite"/></circle><text x="855" y="540">X</text></g>
+      <g><circle cx="925" cy="536" r="18" fill="#0F172A" stroke="rgba(255,255,255,0.12)" filter="url(#softGlow)"><animate attributeName="opacity" values="0.7;1;0.7" dur="4s" begin="1.8s" repeatCount="indefinite"/></circle><text x="925" y="541" font-size="14">🌐</text></g>
+    </g>
+
+    <rect x="484" y="24" width="672" height="562" rx="18" fill="none" stroke="rgba(255,255,255,0.08)"/>
+  </g>
+</g>
+</svg>
