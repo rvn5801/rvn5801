@@ -213,7 +213,7 @@
     <text x="820" y="46" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#475569">rvn5801@github:~</text>
 
     <text x="508" y="100" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#0F172A" opacity="0">
-      Hi 👋
+      Hello 👋
       <animate attributeName="opacity" dur="0.6s" begin="0.3s" fill="freeze" values="0;1"/>
     </text>
     <text x="508" y="140" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="25" font-weight="700" fill="url(#accentGrad)" opacity="0">
